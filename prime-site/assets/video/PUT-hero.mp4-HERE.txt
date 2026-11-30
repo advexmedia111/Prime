@@ -1,2 +1,0 @@
-Save the hero video in this folder as: hero.mp4
-Recommended: H.264 MP4, 1920x1080, 10-20 seconds, no audio, under 8 MB.
